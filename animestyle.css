@@ -1,0 +1,19 @@
+.shiteholder{
+margin:16px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-left: 37%;
+font-size: large;
+color: aliceblue;
+box-sizing: content-box;
+border: 50px;
+padding: 20px;
+border: 2px solid antiquewhite;
+overflow: hidden;
+width: 500px;
+border-radius: 10px;
+
+
+
+}
